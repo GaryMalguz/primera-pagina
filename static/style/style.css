@@ -1,0 +1,9 @@
+body{
+    background-image: url('../img/fondoWeb.png');
+}
+.loginUsuario{
+    margin-top: 10%;
+    margin-left: 20%;
+    margin-right: 20%;
+    background-color: rgb(146, 229, 229);
+}
